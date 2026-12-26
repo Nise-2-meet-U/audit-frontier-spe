@@ -1,0 +1,31 @@
+{
+  "title": "Replication Package for \"The Audit Frontier: Zero-Overrun Parallel Reference Verification for LLM Leaderboards\"",
+  "upload_type": "dataset",
+  "description": "Offline replication package accompanying the manuscript \"The Audit Frontier: Zero-Overrun Parallel Reference Verification for LLM Leaderboards\" (submitted to Software: Practice and Experience). Includes versioned fingerprints, all 142 live GLM-5.3-Flash teacher batches (18,149 calls), 36 BIRD-11 workstation cache-lifetime batches, archived Xeon SQLite and tau2-Bench traces, billing/window/budget analysis scripts, and flat LaTeX/figure rebuild pipeline. Extract Replication.zip and run `python -B reproduce.py --build` to verify checksums and rebuild all tables, figures, and PDFs completely offline. Derived prediction fingerprints retain upstream CC BY-SA 4.0 terms from the IBM Text2SQL-Eval-Toolkit archive; upstream benchmark databases are referenced by revision and SHA-256 rather than redistributed.",
+  "creators": [
+    {
+      "name": "Lu, Yu",
+      "affiliation": "Nankai University; Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "Xiong, Zhoubing",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "He, Bin",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    },
+    {
+      "name": "Kuang, Jinjun",
+      "affiliation": "Chongqing Changan Wangjiang Industrial Group Co., Ltd."
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "keywords": [
+    "continuous evaluation",
+    "regression testing",
+    "reference oracles",
+    "parallel scheduling",
+    "large language models"
+  ]
+}

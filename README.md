@@ -1,0 +1,21 @@
+# The Audit Frontier
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25663725.svg)](https://doi.org/10.5281/zenodo.25663725)
+
+Offline replication package for *The Audit Frontier: Zero-Overrun Parallel Reference Verification for LLM Leaderboards* (archived on Zenodo at `https://doi.org/10.5281/zenodo.25663725`). Extract `Replication.zip`, install the versions in `requirements.txt`, and use CPython 3.11.14 with TeX Live 2024 (pdfLaTeX with newtxtext, titlesec, enumitem, cite, xurl, microtype and standard LaTeX packages). The reference build used 64-bit Windows. Set PDFLATEX to the compiler path if needed. Byte comparisons depend on matching the numerical libraries, fonts and TeX installation.
+
+    python -B reproduce.py --build
+
+The driver checks the manifest and opens a new recomputed directory. Use --target another_name for a second run. It starts from the hash-verified records and source files, excludes generated tables, CSVs, plots and PDFs, unpacks historical.zip and checks its own manifest. It then recomputes the results and compares the bytes of each expected output. The reference documents in deliverables are comparison targets. The build needs no network connection, model weights or database downloads. The scripts for the original data acquisition remain for method inspection. The driver uses their recorded trials and verification functions.
+
+The nested conversational archive locates a font by family in its optional plotting script. The archive manifest incorporates this portability edit. All measured records match the input archive byte for byte.
+
+## Reading the evidence
+
+* experiments/exp1_llm_oracle includes the pinned version, all 142 batches and HTTP records, published versions and validation calls. Times are monotonic seconds. Trial block identifiers start at zero. Printed supplementary tables count from one. The 12.6% initial-session drift rate is 901 of 7,128. The complete timed series uses 18,149 calls. Calibration and unpinned publications have separate journals.
+* experiments/exp2_unified_harness contains 36 workstation batches. historical.zip contains the 270 archived window streams, subset and isolated streams, conversational evidence and verification code. Worker time measures occupied intervals. On Xeon the recorded end event is publication. Charges on excess SQL jobs use the worker's duration.
+* B1_billing.py pools key means across the 25 full-ranking runs at eight workers. All 176 keys contribute to the CV distribution, using sample SD and interpolated quantiles. The ten- and eleven-run samples in variation.csv isolate work on the 173-key set. Prices are illustrative. Raw bills include all charged generations. The 95% interval holds the key weights fixed and uses five paired blocks for the per-policy total.
+* B2_windows.py replays each Safe-4 prefix and records the two endpoints, head distance and certified width before each commitment. The publication repair check uses the complete census for changed-row detection and final validation. Reopened counts include certificates whose sign immediately reverses. No new inference is attributed to this offline check.
+* B5_budget.py uses the same FIFO replay engine as exp3_pareto/frontier.py. The per-batch counter increases on the first reservation of an uncertified key, with no refund. The diagnostic eager run restricted to the known frontier is a retrospective decomposition. The teacher model uses fixed means of observed eight-worker durations, so absolute replay time is separate from measured time. budget_blocks.csv contains all 1,950 replay schedules. The SQL aggregate gives each of the 100 request sets equal weight.
+* table_checks.csv, spe_cells.csv and numerical_crosswalk.csv connect reported values to source records. The interactive price grid in exp3_pareto/frontiers.html is local. The figure data and rendering code are under figures. The flat TeX sources are built from manuscript fragments by manuscript/build.py.
+* The source manifests identify the public prediction and database revisions. The package contains derived evidence for offline checking. Original datasets remain subject to their providers' terms. For software and bibliographic provenance see the article, publications.json and reference_records.json.
